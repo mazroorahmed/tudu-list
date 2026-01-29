@@ -1,0 +1,95 @@
+.container-1{
+    width:800px;
+   min-height: 400px;
+    max-height: max-content;
+    border-style: dotted;
+    border-color: rgb(139, 8, 8);
+    background-color: rgb(135, 7, 185);
+    text-align: center;
+    display: block;
+    margin-left: 250px;
+    margin-top: 50px;
+    border-radius: 30px;
+}
+#buttons{
+    margin-top: 20px;
+    margin-left:250px;
+}
+  
+#cl-btn{
+    background-color: burlywood;
+    font-size: medium;
+    border-radius: 30px;
+    height: 40px;
+    width:80px;
+    border: 2px;
+    border-style: none;
+    cursor: pointer;
+    color: white;
+    gap: 40px;
+}
+#cl-btn:active{
+    background-color: rgb(197, 24, 24);
+}
+#ad-btn{
+    background-color: rgb(37, 37, 204);
+    font-size: medium;
+    border-radius: 30px;
+    height: 40px;
+    width:80px;
+    border: 2px;
+    border-style: none;
+    cursor: pointer;
+    color: white;
+    
+}
+#ad-btn:active{
+    background-color: rgb(3, 3, 71);
+}
+.typingBox{
+    margin-top: 40px;
+   
+}
+#typingBar{
+    border-radius: 15px;
+    border-style: none;
+}
+#li{
+    color: aliceblue;
+}
+#edit-btn{
+ background-color:rgb(58, 91, 236);
+ color: white;
+ border-radius: 12px;
+ font-size: medium;
+ border-radius: 30px;
+ height: 40px;
+ width:60px;
+ border: 2px;
+ border-style: none;
+ cursor: pointer;
+  
+}
+#edit-btn:hover{
+    background-color: rgb(2, 2, 70);  
+}
+#delete-btn:hover{
+    background-color: rgb(75, 5, 5);  
+}
+#delete-btn{
+ background-color: rgb(240, 63, 63);
+ color: white;
+ border-radius: 12px;
+ border-radius: 12px;
+ font-size: medium;
+ border-radius: 30px;
+ height: 40px;
+ width:60px;
+ border: 2px;
+ border-style: none;
+ cursor: pointer;
+ 
+}
+.todo-name{
+ color: rgb(65, 2, 2);
+}
